@@ -1,3 +1,5 @@
+[![CloudFront](https://img.shields.io/badge/CloudFront-LIVE-brightgreen?style=for-the-badge&logo=aws)](https://d1bzt4aoh6lvyi.cloudfront.net/)
+
 # 🌐 AWS Static Website with Terraform and CloudFront
 
 ![Terraform](https://img.shields.io/badge/Terraform-0.15.0-blue?logo=terraform&logoColor=white)
